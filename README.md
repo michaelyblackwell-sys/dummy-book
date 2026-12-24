@@ -2,7 +2,7 @@
 
 A page that turns a Scrivener comic script into a rough comic you can flip through while you're still writing it.
 
-![Dummy Book open to pages 4 and 5 of the sample script, with a giant $27 OVER marked as a reveal on page 4](docs/book.png)
+![Dummy Book open to pages 4 and 5 of the sample script, with a giant POP and a third stick figure marked as a reveal on page 4](docs/book.png)
 
 I write comic scripts in Scrivener, and the thing that kept pulling me out of the writing was keeping my pages straight. A reveal only works if the reader has to turn the page to get to it. Add one page near the front and every reveal after it can slip to the wrong side, and a script won't tell you that. A dummy book will. It's the folded paper mock-up that comic makers use to check their pages, and this one builds itself from the script.
 
