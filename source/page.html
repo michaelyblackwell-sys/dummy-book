@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Lettering fonts inside this file, under the SIL Open Font License 1.1 (https://scripts.sil.org/OFL):
+     Comic Neue, Copyright 2014 The Comic Neue Project Authors. Bangers, Copyright 2010 The Bangers Project Authors.
+     Patrick Hand, Copyright 2010-2012 Patrick Wagesreiter. Subset for size. -->
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dummy Book</title>
+<style>/*FONTS*/
+/*CSS*/</style>
+</head>
+<body>
+<header>
+  <h1>Dummy Book</h1>
+  <div id="src"><b id="name">No script open</b><span id="stat"></span></div>
+  <button id="bPick" hidden>Change folder</button>
+  <nav id="tabs" role="tablist" hidden>
+    <button role="tab" data-v="book" aria-selected="true">Book</button>
+    <button role="tab" data-v="all" aria-selected="false">All pages</button>
+    <button role="tab" data-v="lines" aria-selected="false">Script lines <i id="badge" hidden></i></button>
+  </nav>
+  <div id="acts">
+    <button id="bOpen" hidden>Open</button>
+    <button id="bPrint" hidden>Print</button>
+    <button id="bSet" hidden>Settings</button>
+    <button id="bHelp">Help</button>
+  </div>
+</header>
+
+<div id="alerts" role="status" aria-live="polite"></div>
+
+<main id="empty">
+  <div class="drop" id="dropbox">
+    <h2>Drag your Scrivener project here</h2>
+    <p>Use the .scriv file itself, straight from the Finder. The book then follows along as you write. Nothing in the project is changed.</p>
+    <p class="or">or copy your script in Scrivener and press <kbd>⌘V</kbd> on this page</p>
+    <p class="row"><button id="bChoose">Choose a file</button> <button id="bPasteBox">Paste into a box</button> <button id="bSample">Try the made-up sample</button></p>
+    <p id="recent"></p>
+  </div>
+  <p class="fine">Works offline. Your script stays on this Mac, and there is no AI in here.</p>
+</main>
+
+<main id="work" hidden>
+  <section id="view">
+    <div id="vBook">
+      <div id="stage">
+        <button class="arr" id="prev" aria-label="Previous pages">‹</button>
+        <div id="book"></div>
+        <button class="arr" id="next" aria-label="Next pages">›</button>
+      </div>
+      <p id="where"></p>
+      <div id="rail" aria-label="All pages, small"></div>
+    </div>
+    <div id="vAll" hidden></div>
+    <div id="vLines" hidden></div>
+  </section>
+  <aside id="side"></aside>
+</main>
+
+<dialog id="dPaste"><form method="dialog"><h2>Paste your script</h2><p>Click in the box and press <kbd>⌘V</kbd>.</p><textarea id="pasteBox" rows="6" aria-label="Paste your script here"></textarea><p class="row"><button value="x">Close</button></p></form></dialog>
+<dialog id="dPick"><form method="dialog"><h2 tabindex="-1" autofocus>Which part is the book?</h2><p>“<span id="pickIn"></span>” has more than one folder. Pick an issue or a script. Each keeps its own reveal marks, and I’ll open the same one next time.</p><div id="folders"></div><p class="row"><button value="x">Cancel</button></p></form></dialog>
+<dialog id="dCast"><form method="dialog"><h2 tabindex="-1" autofocus>Characters</h2><p>Pick a figure and a color for each. They stay the same on every page, and in every issue of the same project.</p><div id="castList"></div><p class="row"><button value="x">Done</button></p></form></dialog>
+<dialog id="dPrint"><form method="dialog">
+  <h2 tabindex="-1" autofocus>Print a copy</h2>
+  <div class="opt"><h3>Fold-over booklet</h3><p id="bkInfo"></p><p><button type="button" id="mkBook" class="main">Save the booklet PDF</button></p>
+  <p>Open it in Preview and print two-sided, flipped on the short edge, at 100% scale. Then stack the sheets, fold them down the middle and staple the fold.</p></div>
+  <div class="opt"><h3>True-size pages</h3><p>One page to a sheet, at the real size, to see how small the lettering is in the hand.</p><p><button type="button" id="mkProof">Save the true-size PDF</button></p><p>Print at 100% scale, not “Scale to Fit”.</p></div>
+  <label class="chk"><input type="checkbox" id="pFigs"> Include the stick figures</label>
+  <label class="chk"><input type="checkbox" id="pNotes"> Include your art notes in the blank panels</label>
+  <p id="pMsg" role="status"></p>
+  <p class="row"><button value="x">Close</button></p></form></dialog>
+<dialog id="dSet"><form method="dialog"><h2 tabindex="-1" autofocus>Settings</h2>
+  <label>Page size <select id="sTrim"></select></label>
+  <label>Lettering size <select id="sSize"></select></label>
+  <label>Page 1 is <select id="sLeft"><option value="0">a right-hand page</option><option value="1">a left-hand page</option></select></label>
+  <label class="chk"><input type="checkbox" id="sCaps"> Letter in capitals, as most comics do. Your script isn't changed.</label>
+  <label class="chk"><input type="checkbox" id="sFigs"> Show a stick figure for each speaker</label>
+  <label class="chk"><input type="checkbox" id="sNotes"> Show your art notes in the blank panels</label>
+  <label class="chk"><input type="checkbox" id="sFollow"> Turn to the page I'm writing when the script changes</label>
+  <h3>Your own labels</h3>
+  <p>I already know SFX, FX, SOUND, CAPTION, CAP, NARRATION and the like. If you use another word, add it here, with commas between.</p>
+  <label>For a sound effect <input type="text" id="sSfx" placeholder="ONO, BANG"></label>
+  <label>For a caption <input type="text" id="sCap" placeholder="BOXED, VOX"></label>
+  <p id="habits" hidden>I also go by where you place captions or sounds, as you told me. <button type="button" class="link" id="sRules">Forget those placements</button></p>
+  <h3>Reveal marks</h3>
+  <p>Marks and row changes are kept in this browser. Save a copy if you clear Safari's website data or want them on another Mac.</p>
+  <p class="row"><button type="button" id="mSave">Save a copy of the marks</button> <button type="button" id="mLoad">Load marks</button></p>
+  <p class="row"><button type="button" id="mForget" class="warn">Forget this script</button> <button value="x">Done</button></p></form></dialog>
+<dialog id="dHelp"><form method="dialog">
+  <h2 tabindex="-1" autofocus>Using it with Scrivener</h2>
+  <h3>Follow along while you write</h3>
+  <ol><li>Put this window beside Scrivener.</li><li>In the Finder, find your project (the .scriv file) and drag it onto this page.</li><li>Keep writing. Scrivener saves about two seconds after you stop typing, and the book updates just after that.</li></ol>
+  <p>You'll drag the project in again each time you reopen this page, because Safari forgets it for safety.</p>
+  <p>If the project holds several issues, you pick which folder to show. <b>Change folder</b> at the top switches to another.</p>
+  <h3>Or copy and paste</h3>
+  <ol><li>In Scrivener, click the issue's folder and press <kbd>⌘1</kbd> to see every page together.</li><li>Click in the text, then press <kbd>⌘A</kbd> and <kbd>⌘C</kbd>.</li><li>Click on this page and press <kbd>⌘V</kbd>. Do the same again whenever you want a fresh look.</li></ol>
+  <h3>Reveals</h3>
+  <p>Click a panel, then <b>Mark as a reveal</b>. A reveal is on a page turn when its page is a left-hand one, because readers only see that page after turning. If adding or cutting a page moves it to a right-hand page, a red note appears. The mark stays with the panel even when you move or reword it.</p>
+  <h3>Characters</h3>
+  <p>Everyone who speaks in a panel gets a stick figure, with a color of their own. They all start out neutral. Pick female, male or another color under <b>Characters</b>, beside the book. Someone marked <b>(OFF)</b> or speaking over comms isn't drawn, and their balloon points off the panel. Click a panel to take someone out, put them in, or add someone who doesn't speak.</p>
+  <h3>What the drawing means</h3>
+  <p>The panels are placeholders in a plain grid, and you can change the panels per row for any page. Lettering is drawn at print size. When a panel is too full, the words shrink until they fit and the panel gets a red edge, so nothing you wrote goes missing.</p>
+  <h3>Sound effects and captions</h3>
+  <p>Type them however suits you: <b>SFX: BOOM</b>, <b>SFX - BOOM</b>, or <b>SFX</b> as the speaker with <b>BOOM</b> under it. <b>CAPTION</b> works the same way. A sound with no label is lettered too, and flagged so you can check it.</p>
+  <h3>Lines it isn't sure about</h3>
+  <p><b>Script lines</b> shows every line and how it was read. If one is wrong, change it there, or click its panel on the page and change it beside the book. A blue question mark shows which panels to look at. Your script stays as it is.</p>
+  <h3>Keys</h3><p><kbd>←</kbd> <kbd>→</kbd> turn pages, <kbd>R</kbd> marks the selected panel.</p>
+  <p class="fine">Lettering fonts: Comic Neue, Bangers and Patrick Hand, all under the SIL Open Font License 1.1.</p>
+  <p class="row"><button value="x">Close</button></p></form></dialog>
+<input type="file" id="file" hidden><input type="file" id="markFile" accept=".json" hidden>
+<script id="sample" type="text/plain" data-title="/*SAMPLETITLE*/" data-reveals="/*SAMPLEREVEALS*/">/*SAMPLE*/</script>
+<script>
+"use strict";
+var FONT64 = /*FONTJSON*/;
+/*JS*/
+</script>
+</body>
+</html>

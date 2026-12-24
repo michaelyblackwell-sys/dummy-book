@@ -1,0 +1,43 @@
+DUMMY BOOK: how to use it with Scrivener
+
+1. Download "Dummy Book.html" to your Mac and open it in Safari.
+2. Press "Try the made-up sample" first if you want to see what it does.
+
+To follow along while you write
+- In the Finder, find your Scrivener project (the .scriv file) and drag it onto the page.
+- Keep writing. The book updates a few seconds after you stop typing.
+- Drag the project in again each time you reopen the page.
+
+If dragging doesn't work, copy and paste
+- In Scrivener, click the issue's folder and press Command-1.
+- Click in the text, press Command-A, then Command-C.
+- Click on the page in Safari and press Command-V. Repeat for a fresh look.
+
+Projects with several issues
+- After you drag the project in, pick the folder to show, such as one issue. It opens the same one next time.
+- "Change folder" at the top switches. Each issue keeps its own reveal marks.
+
+Sound effects and captions
+- Type them however suits you: "SFX: BOOM", "SFX - BOOM", or SFX as the speaker with BOOM under it. CAPTION works the same way.
+- A short line set to the right with no label is read as a caption.
+- A blue question mark on a panel means a line there needs a check. Click the panel and correct it beside the page.
+- If you use a label of your own, add it in Settings.
+
+Characters
+- Everyone who speaks in a panel gets a stick figure in a color of their own. They all start out neutral.
+- Pick female, male or another color under "Characters", beside the book. It stays the same on every page, and in every issue of the project.
+- Someone marked (OFF) or over comms isn't drawn, and their balloon points off the panel.
+- Click a panel to take someone out, put them in, or add someone who doesn't speak.
+- Settings can turn the figures off.
+
+Reveals
+- Click a panel, then "Mark as a reveal". You get a red note if adding or cutting a page moves it off its page turn.
+
+Print and fold
+- Press Print, then "Save the booklet PDF". Open it in Preview and print two-sided, flipped on the short edge, at 100%. Stack the sheets and fold.
+
+Good to know
+- It reads your project and never writes to it. It works with no internet, and there is no AI in it.
+- Safari keeps the script's text and your marks on this Mac, so the book is there next time. Settings has "Forget this script".
+- The panels are placeholders in a plain grid. You can change how many sit in each row.
+- "Script lines" shows how every line was read, and you can correct any of them there.

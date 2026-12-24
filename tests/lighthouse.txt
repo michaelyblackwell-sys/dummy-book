@@ -1,0 +1,126 @@
+PAGE <$n>
+PANEL <$sn>
+Night. A lighthouse on a black rock. Its lamp is lit and turning.
+CAPTION
+The light has never gone out. Not once.
+PANEL <$sn>
+Ines climbs the inside stairs with an oil can.
+INES
+Ninety-one. Ninety-two.
+PANEL <$sn>
+She stops. Light is already spilling down from above.
+INES
+I didn't light you.
+
+PAGE <$n>
+PANEL <$sn>
+The lamp room. Every pane of glass shows her own reflection.
+PANEL <$sn>
+She sets the oil can down on the iron floor.
+SFX
+TONK
+PANEL <$sn>
+She leans out over the rail to call down to the dock.
+INES
+Tom! Did you come up here?
+PANEL <$sn>
+Far below, Tom looks up from his boat, one hand over his eyes.
+TOM
+(shouting)
+I've been bailing since supper!
+
+PAGE <$n>
+PANEL <$sn>
+Close on the brass lamp. The wick is new.
+PANEL <$sn>
+Ines opens the logbook at the desk.
+INES
+Then who signed for it?
+PANEL <$sn>
+The page, in neat handwriting.
+CAPTION (LOGBOOK)
+Lamp trimmed at nine. Oil filled. Stairs swept. I heard her on the stairs and put the kettle on.
+PANEL <$sn>
+Ines, very still.
+INES
+That's my handwriting.
+PANEL <$sn>
+Her hand on the page. A second hand enters the frame.
+
+PAGE <$n>
+PANEL <$sn>
+Full page. A second Ines stands across the desk, holding two cups.
+OTHER INES
+You're early.
+
+PAGE <$n>
+PANEL <$sn>
+The two of them, the desk between.
+INES
+Who are you?
+OTHER INES
+The one who stayed.
+PANEL <$sn>
+Other Ines pours the tea.
+OTHER INES
+You went down to the boat in the spring. You meant to come back up. I kept the lamp because somebody had to, and after a while there was a person doing it, and the person was me.
+INES
+I never went down.
+OTHER INES
+That's what I said too, the first year. Then I stopped saying it out loud, because the stairs carry sound and I didn't like hearing it come back in the wrong order.
+INES
+This is my lighthouse. My name is on the door, my coat is on the hook, and that is my mother's teapot.
+OTHER INES
+Your name, yes. Your coat. And who do you think has been washing the teapot, every night, for eleven years, so it would be clean when you got back?
+PANEL <$sn>
+Ines looks at the cup. She doesn't take it.
+PANEL <$sn>
+The lamp turns. For a moment there is only one shadow.
+PANEL <$sn>
+Same.
+
+PAGES <$n>-<$n>
+PANEL <$sn>
+Across both pages: the lighthouse cut open like a doll's house, an Ines on every landing, each doing one small job.
+CAPTION
+Ninety-two steps.
+PANEL <$sn>
+Bottom right. Tom's boat bumping the dock, empty.
+SFX
+bump
+
+PAGE <$n>
+PANEL <$sn>
+Tom on the stairs with a lantern.
+TOM
+Ines?
+PANEL <$sn>
+Two voices, from above.
+INES (OFF)
+Up here!
+OTHER INES (OFF)
+Don't.
+PANEL <$sn>
+Tom looks at the logbook in his hand.
+PANEL <$sn>
+The last entry.
+CAPTION (LOGBOOK)
+Tom came up at midnight. We gave him the second cup.
+
+PAGE <$n>
+PANEL <$sn>
+The lamp goes out.
+PANEL <$sn>
+Same.
+PANEL <$sn>
+A match flares. Three faces.
+INES
+Which of us lit that?
+
+PAGE <$n>
+PANEL <$sn>
+Morning, calm sea. The boat is gone.
+CAPTION
+The light has never gone out.
+PANEL <$sn>
+On the desk: three cups, washed and turned over to dry.
