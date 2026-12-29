@@ -103,7 +103,8 @@ function bookletPdf(book, lays, opt, fonts, title) {
 }
 function proofPdf(book, lays, opt, fonts, title) {
   var T = TRIMS[opt.trim], W = 612, H = 792, x = (W - T.w) / 2, y = (H - T.h) / 2;
-  var sheets = slotsOf(book).map(function (sl) {
+  var page = arguments[5];
+  var sheets = slotsOf(book).filter(function (_,i) { return !page || i+1===page; }).map(function (sl) {
     return { w: W, h: H, parts: [partFor(sl, lays, opt, x, y, 1)], marks: opt.trim === "mag" ? [] : [{ t: "rect", x: x, y: y, w: T.w, h: T.h, stroke: "#c3cad1", sw: 0.4 }] };
   });
   return makePdf(sheets, fonts, opt.measure, title);

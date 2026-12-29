@@ -21,10 +21,11 @@ There's nothing to install, and it works with no internet.
 - **Shows your pages as a book.** Your dialogue is lettered at print size on left and right pages. A panel with too many words gets a red edge.
 - **Puts someone in the panel.** Everyone who speaks gets a stick figure in their own color, with their balloon pointing at them. Someone marked (OFF) isn't drawn, and their balloon points off the panel. You can add or remove people yourself.
 - **Watches your reveals.** Click a panel and mark it. If adding or cutting a page moves it off its page turn, you get a warning.
+- **Try What If?** Temporarily insert blank pages, remove or reorder pages and see how the marked reveals and spreads would change. Close the preview to discard the experiment without editing your script or marks.
 - **Follows along as you write.** Drag in the Scrivener project and the book updates a few seconds after you stop typing. Copy and paste works too.
 - **Opens one issue at a time.** If a project holds several issues, pick the folder you want. Each one keeps its own marks.
 - **Tells you when it isn't sure.** Everyone types captions and sound effects their own way, so a line it can't place gets a blue question mark, and you can correct it with a click.
-- **Prints a copy to fold.** It saves a booklet PDF for letter paper, or true-size pages.
+- **Prints a copy to fold.** It saves a booklet PDF for letter paper, true-size pages, or a single page.
 
 ![Red warnings that two reveals slid off their page turns after a page was added](docs/reveal-warning.png)
 

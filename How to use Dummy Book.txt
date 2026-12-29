@@ -33,8 +33,12 @@ Characters
 Reveals
 - Click a panel, then "Mark as a reveal". You get a red note if adding or cutting a page moves it off its page turn.
 
+What If?
+- Click What If? after opening a script. Select a page, then insert a blank, remove it, or move it to another position. The preview flags affected reveals and two-page spreads. Undo or reset at any time; closing discards the experiment. Your real script and marks stay as they were.
+
 Print and fold
 - Press Print, then "Save the booklet PDF". Open it in Preview and print two-sided, flipped on the short edge, at 100%. Stack the sheets and fold.
+- Save the true-size PDF or choose a single page position to save one page.
 
 Good to know
 - It reads your project and never writes to it. It works with no internet, and there is no AI in it.

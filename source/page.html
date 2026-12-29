@@ -24,7 +24,7 @@
   <div id="acts">
     <button id="bOpen" hidden>Open</button>
     <button id="bPrint" hidden>Print</button>
-    <button id="bSet" hidden>Settings</button>
+    <button id="bWhatIf" hidden>What If?</button><button id="bSet" hidden>Settings</button>
     <button id="bHelp">Help</button>
   </div>
 </header>
@@ -66,7 +66,7 @@
   <h2 tabindex="-1" autofocus>Print a copy</h2>
   <div class="opt"><h3>Fold-over booklet</h3><p id="bkInfo"></p><p><button type="button" id="mkBook" class="main">Save the booklet PDF</button></p>
   <p>Open it in Preview and print two-sided, flipped on the short edge, at 100% scale. Then stack the sheets, fold them down the middle and staple the fold.</p></div>
-  <div class="opt"><h3>True-size pages</h3><p>One page to a sheet, at the real size, to see how small the lettering is in the hand.</p><p><button type="button" id="mkProof">Save the true-size PDF</button></p><p>Print at 100% scale, not “Scale to Fit”.</p></div>
+  <div class="opt"><h3>True-size pages</h3><p>One page to a sheet, at the real size, to see how small the lettering is in the hand.</p><p><button type="button" id="mkProof">Save the true-size PDF</button></p><p><label>Page position <input id="singleNumber" type="number" min="1" value="1" style="width:5em"></label> <button type="button" id="singlePage">Save one page</button></p><p>Print at 100% scale, not “Scale to Fit”.</p></div>
   <label class="chk"><input type="checkbox" id="pFigs"> Include the stick figures</label>
   <label class="chk"><input type="checkbox" id="pNotes"> Include your art notes in the blank panels</label>
   <p id="pMsg" role="status"></p>
@@ -109,6 +109,22 @@
   <h3>Keys</h3><p><kbd>←</kbd> <kbd>→</kbd> turn pages, <kbd>R</kbd> marks the selected panel.</p>
   <p class="fine">Lettering fonts: Comic Neue, Bangers and Patrick Hand, all under the SIL Open Font License 1.1.</p>
   <p class="row"><button value="x">Close</button></p></form></dialog>
+<dialog id="dWhatIf" aria-labelledby="wiTitle">
+ <form method="dialog">
+ <div class="wiHead"><h2 id="wiTitle" tabindex="-1" autofocus>What If?</h2><button value="x">Close preview</button></div>
+ <p>Try changing page order without editing your script or reveal marks. A two-page spread moves together. Closing discards the experiment.</p>
+ <p id="wiStale" class="wiBad" hidden>The live script has changed. This preview is a snapshot. <button type="button" id="wiRefresh">Refresh from script</button></p>
+ <p id="wiSummary" aria-live="polite"></p>
+ <div class="wiControls">
+  <label>Selected page or spread <select id="wiPick"></select></label>
+  <div class="row"><button type="button" id="wiInsert">Insert blank before</button><button type="button" id="wiDelete">Remove selected</button><button type="button" id="wiUp">Move earlier</button><button type="button" id="wiDown">Move later</button></div>
+  <div class="row"><label>Move to <select id="wiMoveTo"></select></label><button id="wiMove" type="button">Move here</button><button id="wiUndo" type="button">Undo</button><button id="wiReset" type="button">Reset to original</button></div>
+ </div>
+ <h3>What changes?</h3><div id="wiChanges" aria-live="polite"></div>
+ <h3>Preview spreads</h3><p class="wiQuiet">Select a thumbnail to move or remove that page. Original page numbers appear below each preview.</p>
+ <p id="wiEmpty" hidden>All pages removed. Insert a blank, undo, or reset.</p><div id="wiSpread"></div>
+ </form>
+</dialog>
 <input type="file" id="file" hidden><input type="file" id="markFile" accept=".json" hidden>
 <script id="sample" type="text/plain" data-title="/*SAMPLETITLE*/" data-reveals="/*SAMPLEREVEALS*/">/*SAMPLE*/</script>
 <script>
